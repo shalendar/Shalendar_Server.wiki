@@ -29,7 +29,13 @@ Authorization: token
 {
     "data": [
         {
-            "id": "공유 캘린더 사용자ID"
+            "id": "hyeongtaek@gmail.com"
+        },
+        {
+            "id": "초대된 사용자1"
+        },
+        {
+            "id": "초대된 사용자2"
         }
     ],
     "message": "success"
