@@ -115,3 +115,143 @@ Content-Type: application/json
 	"message" : "no schedule"
 }
 ```
+
+
+## 5. 일정 추가
+
+메소드|경로|API
+----|----|----
+POST|/createSche|일정 추가
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	"cid":1,  // 일정을 추가할 달력의 값 int 주의
+	"title":"graduation@@",
+	"sContent":"dddddd",
+	"startDate":"2019-07-16",
+	"startTime":"11-11-11",
+	"endDate":"2019-07-16",
+	"endTime":"22-22-22",
+	"area":"ilsan"
+	
+}
+```
+
+**응답 바디**
+
+- 일정 추가 성공
+
+```
+{
+    "message": "success"
+}
+
+```
+
+
+- 일정 추가 실패 
+
+```
+{
+	"message" : "fail"
+}
+```
+## 6. 일정 수정
+
+메소드|경로|API
+----|----|----
+POST|/updateSche|일정 수정
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	
+	"sid":12, //수정할 일정의 sid (int 주의)
+	"title":"graduation@@",
+	"sContent":"dddddd",
+	"startDate":"2019-07-16",
+	"startTime":"11-11-11",
+	"endDate":"2019-07-16",
+	"endTime":"22-22-22",
+	"area":"ilsan"
+}
+```
+
+**응답 바디**
+
+- 일정 수정 성공
+
+```
+{
+    "message": "success"
+}
+
+```
+
+
+- 일정 수정 실패 
+
+```
+{
+	"message" : "fail"
+}
+```
+
+## 7. 일정 삭제
+
+메소드|경로|API
+----|----|----
+POST|/deleteSche|일정 삭제
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	"sid":11 //삭제할 일정의 sid (int 주의)
+}
+```
+
+**응답 바디**
+
+- 일정 삭제 성공
+
+```
+{
+    "message": "success"
+}
+
+```
+
+
+- 일정 삭제 실패 
+
+```
+{
+	"message" : "fail"
+}
+```
+
