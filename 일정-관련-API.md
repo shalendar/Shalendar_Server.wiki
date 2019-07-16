@@ -62,3 +62,56 @@ Content-Type: application/json
 	"message" : "no schedule"
 }
 ```
+
+
+## 4. 일정 상세 검색
+
+메소드|경로|API
+----|----|----
+POST|/showSche|일정 상세 검색
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	"sid" : "해당 달력 sid 주면 됩니다."
+}
+```
+
+**응답 바디**
+
+- 일전 상세 검색 성공
+
+```
+{
+    "data": {
+        "cid": "11",
+        "sid": "12",
+        "title": "22",
+        "sContent": "11",
+        "startDate": "11",
+        "startTime": "11",
+        "endDate": "11",
+        "endTime": "11",
+        "area": "11"
+    },
+    "message": "success"
+}
+
+```
+
+
+- 해당 일정 sid 값이 없을시 (즉 잘못된 sid 값을 줄 경우)
+
+```
+{
+	"message" : "no schedule"
+}
+```
