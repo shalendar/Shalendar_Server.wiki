@@ -96,7 +96,7 @@ Authorization: token
 	"message" : "success"
 }
 ```
-## 3. Calendar 조회(Cid확인)
+## 4. Calendar 조회(Cid확인)
 
 메소드|경로|API
 ----|----|----
