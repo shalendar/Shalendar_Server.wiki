@@ -15,7 +15,7 @@ Content-Type: application/json
 
 ```
 {
-	"cid" : "해당 달력 id 주면 됩니다."
+	"cid" : 해당 달력 cid 주면 됩니다.  (int 형이니 주의)
 }
 ```
 
@@ -27,8 +27,8 @@ Content-Type: application/json
 {
     "data": [
         {
-            "cid": "11",
-            "sid": "11",
+            "cid": 11,
+            "sid": 11,
             "title": "11",
             "sContent": "11",
             "startDate": "11",
@@ -38,8 +38,8 @@ Content-Type: application/json
             "area": "11"
         },
         {
-            "cid": "11",
-            "sid": "12",
+            "cid": 11,
+            "sid": 12,
             "title": "22",
             "sContent": "11",
             "startDate": "11",
@@ -81,7 +81,7 @@ Content-Type: application/json
 
 ```
 {
-	"sid" : "해당 달력 sid 주면 됩니다."
+	"sid" : 해당 달력 sid 주면 됩니다. (int 형이니 주의)
 }
 ```
 
@@ -92,8 +92,8 @@ Content-Type: application/json
 ```
 {
     "data": {
-        "cid": "11",
-        "sid": "12",
+        "cid": 11,
+        "sid": 12,
         "title": "22",
         "sContent": "11",
         "startDate": "11",
