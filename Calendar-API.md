@@ -120,7 +120,7 @@ Authorization: token
 
 메소드|경로|API
 ----|----|----
-POST|/readAllCal|캘린더 전체 조회
+POST|/readAllCal|캘린더 전체 조회(캘린더 정보(data), 캘린더 사용자들 정보(data2)순서대로 )
 
 **요청 헤더**
 
@@ -145,26 +145,53 @@ Authorization: token
 {
     "data": [
         {
-            "id": "12123f",
-            "cid": "5",
-            "calName": "졸2프",
-            "calContent": "asdf",
+            "id": "123123",
+            "cid": "11",
+            "calName": "123123",
+            "calContent": "쉘린더 프로젝트555",
             "userCount": 0,
-            "img_url": "asdf",
-            "updateCalName": null
+            "img_url": "exampleIma5555ge.jpg"
         },
         {
             "id": "123123",
             "cid": "12",
-            "calName": "새로운졸프",
-            "calContent": null,
+            "calName": "마지막",
+            "calContent": "마지막 프로젝트",
             "userCount": 0,
-            "img_url": null,
-            "updateCalName": null
+            "img_url": "마지막.jpg"
         }
     ],
+    "data2": [
+        [
+            {
+                "id": "123123",
+                "pw": "123123",
+                "userName": "123123",
+                "img_url": "이거로 변경"
+            },
+            {
+                "id": "asdf",
+                "pw": "asdf",
+                "userName": "asdf",
+                "img_url": "이거로 변경"
+            }
+        ],
+        [
+            {
+                "id": "123123",
+                "pw": "123123",
+                "userName": "123123",
+                "img_url": "이거로 변경"
+            },
+            {
+                "id": "asdf",
+                "pw": "asdf",
+                "userName": "asdf",
+                "img_url": "이거로 변경"
+            }
+        ]
+    ],
     "message": "success"
-}
 ```
 - 캘린더 조회 실패
 
