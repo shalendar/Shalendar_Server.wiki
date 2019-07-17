@@ -41,6 +41,13 @@ Authorization: token
     "message": "success"
 }
 ```
+- 캘린더 조회 실패
+
+```
+{
+    "message": "fail"
+}
+```
 ## 2. 공유 캘린더 사용자 추가
 
 메소드|경로|API
@@ -58,7 +65,7 @@ Authorization: token
 
 ```
 {
-	"id" : "hyeongtaek@gmail.com",
+	"id" : "hyeongtaek@gmail.com(초대 대상 id)",
 	"cid" : "해당 캘린더cid 값"
 }
 ```
@@ -70,5 +77,12 @@ Authorization: token
 ```
 {
 	"message" : "success"
+}
+```
+- 공유 캘린더 사용자 추가 실패
+
+```
+{
+	"message" : "fail"
 }
 ```
