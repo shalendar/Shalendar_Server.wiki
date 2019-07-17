@@ -56,7 +56,7 @@ Authorization: token
 
 ```
 {
-	"calName" : "프로젝트 명"
+	"cid" : "제공받은 프로젝트 cid"
 }
 ```
 
@@ -93,8 +93,8 @@ Authorization: token
 
 ```
 {
-	"calName" : "프로젝트 명",
-        "updateCalName" : "변경할 프로젝트 명",
+	"cid" : "대상 프로젝트 cid",
+        "calName" : "변경할 프로젝트 명",
         "calContent" : "변경할 프로젝트 내용",
         "img_url" : "변경할ImageURL"
 }
