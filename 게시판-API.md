@@ -1,0 +1,184 @@
+# Shalendar API
+
+## 1. Comment 작성
+
+메소드|경로|API
+----|----|----
+POST|/createComments|댓글 작성
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+Authorization: token
+```
+
+**요청 바디**
+
+```
+{
+	"cid" : "캘린더id값",
+	"sid" : "일정id값",
+        "comments":"댓글 내용"
+}
+```
+
+**응답 바디**
+
+- 댓글 작성 성공
+
+```
+{
+	"message" : "success"
+}
+```
+- 댓글 작성 실패
+
+```
+{
+	"message" : "fail"
+}
+```
+## 2. Comment 삭제
+
+메소드|경로|API
+----|----|----
+POST|/deleteComments|댓글 삭제
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+Authorization: token
+```
+
+**요청 바디**
+
+```
+{
+	"cid" : "캘린더id값",
+        "sid" : "일정id값",
+        "commentNum" : "대상 댓글 id값(댓글조회시 받은 정보,고유값)"
+}
+```
+
+**응답 바디**
+
+- 댓글 삭제 성공
+
+```
+{
+	"message" : "success"
+}
+```
+- 댓글 삭제 실패
+
+```
+{
+	"message" : "fail"
+}
+```
+## 3. Comment 수정
+
+메소드|경로|API
+----|----|----
+POST|/updateComments|댓글 수정
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+Authorization: token
+```
+
+**요청 바디**
+
+```
+{
+	"cid" : "대상 캘린더id값",
+        "sid" : "대상 일정id값",
+        "comments" : "변경할 댓글 내용",
+        "commentNum" : "대상 댓글 id값(댓글조회시 받은 정보,고유값)"
+}
+```
+
+**응답 바디**
+
+- 댓글 수정 성공
+
+```
+{
+	"message" : "success"
+}
+```
+- 댓글 수정 실패
+
+```
+{
+	"message" : "fail"
+}
+```
+## 4. 댓글 전체 조회
+
+메소드|경로|API
+----|----|----
+POST|/readAllCal|댓글 전체 조회(하나의 일정에서)
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+Authorization: token
+```
+
+**요청 바디**
+
+```
+{
+	"cid" : "대상 캘린더id값",
+        "sid" : "대상 일정id값"
+}
+```
+
+**응답 바디**
+
+- 댓글 조회 성공
+
+```
+{
+    "data": [
+        {
+            "commentNum": 10,
+            "comments": "변경완료",
+            "cid": "12",
+            "sid": "1",
+            "id": "123123",
+            "rdate": "2019-07-19 02:56:25.0"
+        },
+        {
+            "commentNum": 11,
+            "comments": "123123",
+            "cid": "12",
+            "sid": "1",
+            "id": "123123",
+            "rdate": "2019-07-19 02:56:26.0"
+        },
+        {
+            "commentNum": 12,
+            "comments": "123123",
+            "cid": "12",
+            "sid": "1",
+            "id": "123123",
+            "rdate": "2019-07-19 02:56:27.0"
+        }
+    ],
+    "message": "success"
+}
+```
+- 댓글 조회 실패
+
+```
+{
+    "message": "fail"
+}
+```
