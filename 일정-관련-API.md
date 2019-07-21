@@ -256,3 +256,73 @@ Content-Type: application/json
 }
 ```
 
+
+## 8. 일정 검색
+
+메소드|경로|API
+----|----|----
+POST|/searchSche|일정 검색
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+Authorization: token
+
+```
+
+**요청 바디**
+
+```
+{
+	"titel": "검색할 titel"
+}
+```
+
+**응답 바디**
+
+- 일정 검색 성공
+
+```
+{
+    "data": [
+      
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 22,
+            "title": "test2",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan"
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 23,
+            "title": "test3",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan"
+        },
+
+    ],
+    "message": "success"
+}
+
+```
+
+
+- 해당 일정 없을 시 
+
+```
+{
+	"message" : "no schedule"
+}
+```
