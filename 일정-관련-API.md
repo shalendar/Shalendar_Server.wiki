@@ -127,6 +127,7 @@ POST|/createSche|일정 추가
 
 ```
 Content-Type: application/json
+Authorization: token
 
 ```
 
