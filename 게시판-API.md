@@ -182,3 +182,279 @@ Authorization: token
     "message": "fail"
 }
 ```
+
+## 5. 게시판 초기화면
+
+메소드|경로|API
+----|----|----
+POST|/initBoard|게시판 초기화면
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	"cid": "2"
+}
+```
+
+**응답 바디**
+
+- 해당 게시판 부여 (해당 달력에 일정이 있을시 message는 success)
+
+```
+{
+    "sharePeopleNum": 2,
+    "shareUserData": [
+        {
+            "id": "213",
+            "pw": null,
+            "userName": "ab",
+            "img_url": "bb"
+        },
+        {
+            "id": "1234",
+            "pw": null,
+            "userName": "1234",
+            "img_url": null
+        },
+  
+    ],
+    "calendarData": {
+        "id": null,
+        "cid": null,
+        "calName": "졸업프로젝트",
+        "calContent": "쉘린더 프로젝트",
+        "userCount": 0,
+        "img_url": "exampleImage.jpg"
+    },
+    "scheduleData": [
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 18,
+            "title": "graduation@@",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 19,
+            "title": "graduation@@",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 20,
+            "title": "gra",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 5
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 21,
+            "title": "test",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 4
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 22,
+            "title": "test2",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 23,
+            "title": "test3",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 24,
+            "title": "te",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        }
+    ],
+    "message": "success"
+}
+
+```
+
+
+- 해당 게시판 부여 (해당 달력에 일정이 있을시 message는 no schedule)
+
+```
+{
+	 "sharePeopleNum": 2,
+    "shareUserData": [
+        {
+            "id": "213",
+            "pw": null,
+            "userName": "ab",
+            "img_url": "bb"
+        },
+        {
+            "id": "1234",
+            "pw": null,
+            "userName": "1234",
+            "img_url": null
+        },
+  
+    ],
+    "calendarData": {
+        "id": null,
+        "cid": null,
+        "calName": "졸업프로젝트",
+        "calContent": "쉘린더 프로젝트",
+        "userCount": 0,
+        "img_url": "exampleImage.jpg"
+    },
+    "scheduleData": [
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 18,
+            "title": "graduation@@",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 19,
+            "title": "graduation@@",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": null,
+            "cid": 2,
+            "sid": 20,
+            "title": "gra",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 5
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 21,
+            "title": "test",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 4
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 22,
+            "title": "test2",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 23,
+            "title": "test3",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 24,
+            "title": "te",
+            "sContent": "dddddd",
+            "startDate": "2019-07-16",
+            "startTime": "11-11-11",
+            "endDate": "2019-07-16",
+            "endTime": "22-22-22",
+            "area": "ilsan",
+            "numOfComments": 0
+        }
+    ],
+    "message": "no schedule"
+}
+```
+
