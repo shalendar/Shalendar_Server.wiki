@@ -17,9 +17,9 @@ Authorization: token
 
 ```
 form-data
----
-Key     Value
----|---
+------------------
+Key   |  Value
+------|------------
 file    이미지.jpg
 dto     생성할 캘린더정보.json
 ```
