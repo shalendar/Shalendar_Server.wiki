@@ -16,11 +16,12 @@ Authorization: token
 **요청 바디**
 
 ```
-{
-	"calName" : "졸업프로젝트",
-	"calContent" : "쉘린더 프로젝트",
-        "img_url":"exampleImage.jpg"
-}
+form-data
+---
+Key     Value
+---|---
+file    이미지.jpg
+dto     생성할 캘린더정보.json
 ```
 
 **응답 바디**
