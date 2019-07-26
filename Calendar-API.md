@@ -19,10 +19,10 @@ Authorization: token
 {
 	"file" : "image.jpg",
 	"dto"	: {
-					"calName": "abc",
-					"calContent": "this is abc.",
+			"calName": "abc",
+			"calContent": "this is abc.",
 										
-				}
+		   }
 	
 }
 ```
