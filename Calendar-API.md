@@ -16,6 +16,20 @@ Authorization: token
 **요청 바디**
 
 ```
+{
+	"file" : "image.jpg",
+	"dto"	: {
+					"calName": "abc",
+					"calContent": "this is abc.",
+										
+				}
+	
+}
+```
+
+**요청 바디**
+
+```
 form-data
 ------------------
 Key   |  Value
