@@ -15,7 +15,7 @@ Content-Type: application/json
 
 ```
 {
-	"cid" : 해당 달력 cid 주면 됩니다.  (int 형이니 주의)
+	"cid" : "해당 달력 id 주면 됩니다."
 }
 ```
 
@@ -27,26 +27,92 @@ Content-Type: application/json
 {
     "data": [
         {
-            "cid": 11,
-            "sid": 11,
-            "title": "11",
-            "sContent": "11",
-            "startDate": "11",
-            "startTime": "11",
-            "endDate": "11",
-            "endTime": "11",
-            "area": "11"
+            "id": "1234",
+            "cid": 2,
+            "sid": 3,
+            "title": "test",
+            "sContent": "dddddd",
+            "startDate": "2019-05-08 05:15:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
         },
         {
-            "cid": 11,
-            "sid": 12,
-            "title": "22",
-            "sContent": "11",
-            "startDate": "11",
-            "startTime": "11",
-            "endDate": "11",
-            "endTime": "11",
-            "area": "11"
+            "id": "1234",
+            "cid": 2,
+            "sid": 1,
+            "title": "test213",
+            "sContent": "dddddd",
+            "startDate": "2019-05-10 05:10:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 2,
+            "title": "test",
+            "sContent": "dddddd",
+            "startDate": "2019-05-10 05:15:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 8,
+            "title": "t@@",
+            "sContent": "dddddd",
+            "startDate": "2019-07-03 01:18:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 5,
+            "title": "tes12t",
+            "sContent": "dddddd",
+            "startDate": "2019-07-08 01:15:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 6,
+            "title": "tt",
+            "sContent": "dddddd",
+            "startDate": "2019-07-08 01:15:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 7,
+            "title": "tt2",
+            "sContent": "dddddd",
+            "startDate": "2019-07-08 01:18:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
+        },
+        {
+            "id": "1234",
+            "cid": 2,
+            "sid": 4,
+            "title": "tes12t",
+            "sContent": "dddddd",
+            "startDate": "2019-07-08 05:15:00.0",
+            "endDate": "2019-08-04 06:10:00.0",
+            "area": "ilsan",
+            "numOfComments": 0
         }
     ],
     "message": "success"
@@ -62,7 +128,6 @@ Content-Type: application/json
 	"message" : "no schedule"
 }
 ```
-
 
 ## 4. 일정 상세 검색
 
@@ -81,7 +146,7 @@ Content-Type: application/json
 
 ```
 {
-	"sid" : 해당 달력 sid 주면 됩니다. (int 형이니 주의)
+	"sid" : "해당 달력 sid 주면 됩니다."
 }
 ```
 
@@ -92,15 +157,15 @@ Content-Type: application/json
 ```
 {
     "data": {
-        "cid": 11,
-        "sid": 12,
-        "title": "22",
-        "sContent": "11",
-        "startDate": "11",
-        "startTime": "11",
-        "endDate": "11",
-        "endTime": "11",
-        "area": "11"
+        "id": "1234",
+        "cid": 2,
+        "sid": 3,
+        "title": "test",
+        "sContent": "dddddd",
+        "startDate": "2019-05-08 05:15:00.0",
+        "endDate": "2019-08-04 06:10:00.0",
+        "area": "ilsan",
+        "numOfComments": 0
     },
     "message": "success"
 }
@@ -115,7 +180,6 @@ Content-Type: application/json
 	"message" : "no schedule"
 }
 ```
-
 
 ## 5. 일정 추가
 
@@ -135,16 +199,15 @@ Authorization: token
 
 ```
 {
-	"cid":1,  // 일정을 추가할 달력의 값 int 주의
-	"title":"graduation@@",
+	"cid":2,
+	"title":"t@@",
 	"sContent":"dddddd",
-	"startDate":"2019-07-16",
-	"startTime":"11-11-11",
-	"endDate":"2019-07-16",
-	"endTime":"22-22-22",
+	"startDate":"2019-07-03 01:18:00",
+	"endDate":"2019-08-04 06:10:00",
 	"area":"ilsan"
 	
 }
+
 ```
 
 **응답 바디**
@@ -187,10 +250,8 @@ Content-Type: application/json
 	"sid":12, //수정할 일정의 sid (int 주의)
 	"title":"graduation@@",
 	"sContent":"dddddd",
-	"startDate":"2019-07-16",
-	"startTime":"11-11-11",
-	"endDate":"2019-07-16",
-	"endTime":"22-22-22",
+	"startDate":"2019-07-03 01:18:00",
+	"endDate":"2019-08-04 06:10:00",
 	"area":"ilsan"
 }
 ```
@@ -255,7 +316,6 @@ Content-Type: application/json
 	"message" : "fail"
 }
 ```
-
 
 ## 8. 일정 검색
 
