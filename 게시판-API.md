@@ -122,7 +122,7 @@ Authorization: token
 
 메소드|경로|API
 ----|----|----
-POST|/readAllCal|댓글 전체 조회(하나의 일정에서)
+POST|/readComments|댓글 전체 조회(하나의 일정에서)
 
 **요청 헤더**
 
@@ -148,28 +148,60 @@ Authorization: token
 {
     "data": [
         {
-            "commentNum": 10,
-            "comments": "변경완료",
-            "cid": "12",
-            "sid": "1",
-            "id": "123123",
-            "rdate": "2019-07-19 02:56:25.0"
+            "commentNum": 1,
+            "comments": "ee",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-03 08:33:00.0"
         },
         {
-            "commentNum": 11,
-            "comments": "123123",
-            "cid": "12",
-            "sid": "1",
-            "id": "123123",
-            "rdate": "2019-07-19 02:56:26.0"
+            "commentNum": 1,
+            "comments": "eerr",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-03 08:33:00.0"
         },
         {
-            "commentNum": 12,
-            "comments": "123123",
-            "cid": "12",
-            "sid": "1",
-            "id": "123123",
-            "rdate": "2019-07-19 02:56:27.0"
+            "commentNum": 1,
+            "comments": "eqqwe",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-03 08:33:00.0"
+        },
+        {
+            "commentNum": 1,
+            "comments": "e12",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-03 08:33:00.0"
+        },
+        {
+            "commentNum": 0,
+            "comments": "hihi",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-29 19:04:36.0"
+        },
+        {
+            "commentNum": 0,
+            "comments": "hihi@@",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-29 19:09:19.0"
+        },
+        {
+            "commentNum": 0,
+            "comments": "hihi@@!!!!",
+            "cid": "2",
+            "sid": "20",
+            "id": "1234",
+            "rdate": "2019-07-29 19:09:23.0"
         }
     ],
     "message": "success"
