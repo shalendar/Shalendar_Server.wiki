@@ -19,11 +19,12 @@ Authorization: token
 
 ```
 form-data
-------------------
-Key   |  Value
-------|------------
-file    이미지.jpg
-dto     생성할 캘린더정보.json
+-------------------------
+Key         |  Value
+------------|------------
+file          이미지
+calName       생성할 캘린더 이름
+calContent    생성할 캘린더 내용
 ```
 
 **응답 바디**
@@ -95,12 +96,14 @@ Authorization: token
 **요청 바디**
 
 ```
-{
-	"cid" : "대상 프로젝트 cid",
-        "calName" : "변경할 프로젝트 명",
-        "calContent" : "변경할 프로젝트 내용",
-        "img_url" : "변경할ImageURL"
-}
+form-data
+-------------------------
+Key         |  Value
+------------|------------
+file          변경할 이미지
+calName       변경할 캘린더 이름
+calContent    변경할 캘린더 내용
+cid           변경할 cid값
 ```
 
 **응답 바디**
