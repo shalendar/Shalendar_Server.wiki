@@ -386,3 +386,49 @@ Authorization: token
 	"message" : "no schedule"
 }
 ```
+## 9. 일정 추천
+
+메소드|경로|API
+----|----|----
+POST|/recommendSche|일정 추천
+
+**요청 헤더**
+
+```
+Content-Type: application/json
+
+```
+
+**요청 바디**
+
+```
+{
+	"cid":2,
+	"startDate":"2019-09-03 15:00:00"
+}
+```
+
+**응답 바디**
+
+- 일정 추천 성공
+
+```
+{
+    "data": [
+        "0:00 ~ 11:00",
+        "12:40 ~ 15:00",
+        "22:10 ~ 0:00"
+    ],
+    "message": "success"
+}
+```
+
+
+- 추천 일정 없을 시 
+
+```
+{
+	"message" : "null"
+}
+```
+
