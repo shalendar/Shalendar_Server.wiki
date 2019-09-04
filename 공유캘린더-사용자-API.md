@@ -29,13 +29,16 @@ Authorization: token
 {
     "data": [
         {
-            "id": "hyeongtaek@gmail.com"
+            "id": "hyeongtaek@gmail.com",
+            "cid": null
         },
         {
-            "id": "초대된 사용자1"
+            "id": "초대된 사용자1",
+            "cid": null
         },
         {
-            "id": "초대된 사용자2"
+            "id": "초대된 사용자2",
+            "cid": null
         }
     ],
     "message": "success"
