@@ -139,7 +139,7 @@ POST|/showSche|일정 상세 검색
 
 ```
 Content-Type: application/json
-
+Authorization: token
 ```
 
 **요청 바디**
