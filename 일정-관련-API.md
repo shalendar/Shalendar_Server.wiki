@@ -156,14 +156,16 @@ Content-Type: application/json
 ```
 {
     "data": {
-        "id": "1234",
-        "cid": 2,
-        "sid": 3,
-        "title": "test",
-        "sContent": "dddddd",
-        "startDate": "2019-05-08 05:15:00.0",
-        "endDate": "2019-08-04 06:10:00.0",
-        "area": "ilsan",
+        "id": "MIND@gmail.com",
+        "cid": 1,
+        "sid": 1,
+        "title": "밥주기",
+        "sContent": "사료주기",
+        "startDate": "2019-09-10 11:20:00.0",
+        "endDate": "2019-09-10 17:06:00.0",
+        "area": "집",
+        "img_url": "https://shalendarmind.s3.ap-northeast-2.amazonaws.com/profileImage/2019/09/10/7169cfcb-d396-4c49-a78b-2fdeeefb4d8b_20190910_144942.jpg",
+        "userName": "Psj",
         "numOfComments": 0
     },
     "message": "success"
